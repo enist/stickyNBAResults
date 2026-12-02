@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-02T06:31:28.066Z",
+ "updated": "2026-12-02T07:02:08.504Z",
  "games": [
   {
    "datetime": "2026-12-02T00:00:00.000Z",
@@ -118,21 +118,21 @@
   },
   {
    "datetime": "2026-12-02T04:00:00.000Z",
-   "status": "4th Qtr",
-   "status_state": "in_progress",
+   "status": "Final",
+   "status_state": "final",
    "period": 4,
    "postseason": false,
    "visitor_team": {
     "abbreviation": "MIN",
     "name": "Timberwolves",
-    "record": "15-6"
+    "record": "16-6"
    },
    "home_team": {
     "abbreviation": "POR",
     "name": "Trail Blazers",
-    "record": "14-6"
+    "record": "14-7"
    },
-   "visitor_team_score": 112,
+   "visitor_team_score": 113,
    "home_team_score": 104
   },
   {
