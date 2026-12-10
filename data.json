@@ -1,44 +1,5 @@
 {
- "date": "2026-12-08",
- "updated": "2026-12-10T00:11:54.684Z",
- "games": [
-  {
-   "datetime": "2026-12-09T00:00:00.000Z",
-   "status": "Final",
-   "status_state": "final",
-   "period": 4,
-   "postseason": false,
-   "visitor_team": {
-    "abbreviation": "BOS",
-    "name": "Celtics",
-    "record": "16-8"
-   },
-   "home_team": {
-    "abbreviation": "ATL",
-    "name": "Hawks",
-    "record": "14-9"
-   },
-   "visitor_team_score": 111,
-   "home_team_score": 97
-  },
-  {
-   "datetime": "2026-12-09T02:30:00.000Z",
-   "status": "Final",
-   "status_state": "final",
-   "period": 4,
-   "postseason": false,
-   "visitor_team": {
-    "abbreviation": "SAS",
-    "name": "Spurs",
-    "record": "20-5"
-   },
-   "home_team": {
-    "abbreviation": "MEM",
-    "name": "Grizzlies",
-    "record": "16-9"
-   },
-   "visitor_team_score": 109,
-   "home_team_score": 91
-  }
- ]
+ "date": "2026-12-09",
+ "updated": "2026-12-10T06:31:33.247Z",
+ "games": []
 }
