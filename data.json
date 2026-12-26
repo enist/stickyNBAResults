@@ -1,5 +1,101 @@
 {
- "date": "2026-12-24",
- "updated": "2026-12-25T16:40:48.703Z",
- "games": []
+ "date": "2026-12-25",
+ "updated": "2026-12-26T06:32:13.646Z",
+ "games": [
+  {
+   "datetime": "2026-12-25T17:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "SAS",
+    "name": "Spurs",
+    "record": "27-6"
+   },
+   "home_team": {
+    "abbreviation": "NYK",
+    "name": "Knicks",
+    "record": "15-16"
+   },
+   "visitor_team_score": 93,
+   "home_team_score": 91
+  },
+  {
+   "datetime": "2026-12-25T19:30:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "MIA",
+    "name": "Heat",
+    "record": "20-11"
+   },
+   "home_team": {
+    "abbreviation": "BOS",
+    "name": "Celtics",
+    "record": "23-8"
+   },
+   "visitor_team_score": 85,
+   "home_team_score": 131
+  },
+  {
+   "datetime": "2026-12-25T22:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "PHI",
+    "name": "76ers",
+    "record": "20-11"
+   },
+   "home_team": {
+    "abbreviation": "LAL",
+    "name": "Lakers",
+    "record": "23-8"
+   },
+   "visitor_team_score": 126,
+   "home_team_score": 104
+  },
+  {
+   "datetime": "2026-12-26T01:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "OKC",
+    "name": "Thunder",
+    "record": "17-14"
+   },
+   "home_team": {
+    "abbreviation": "MIN",
+    "name": "Timberwolves",
+    "record": "21-11"
+   },
+   "visitor_team_score": 114,
+   "home_team_score": 107
+  },
+  {
+   "datetime": "2026-12-26T03:30:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "DEN",
+    "name": "Nuggets",
+    "record": "17-12"
+   },
+   "home_team": {
+    "abbreviation": "GSW",
+    "name": "Warriors",
+    "record": "15-16"
+   },
+   "visitor_team_score": 116,
+   "home_team_score": 108
+  }
+ ]
 }
