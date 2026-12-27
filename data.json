@@ -1,101 +1,158 @@
 {
- "date": "2026-12-25",
- "updated": "2026-12-26T15:45:36.477Z",
+ "date": "2026-12-26",
+ "updated": "2026-12-27T06:31:55.751Z",
  "games": [
   {
-   "datetime": "2026-12-25T17:00:00.000Z",
+   "datetime": "2026-12-26T18:00:00.000Z",
    "status": "Final",
    "status_state": "final",
    "period": 4,
    "postseason": false,
    "visitor_team": {
-    "abbreviation": "SAS",
-    "name": "Spurs",
-    "record": "27-6"
-   },
-   "home_team": {
-    "abbreviation": "NYK",
-    "name": "Knicks",
-    "record": "15-16"
-   },
-   "visitor_team_score": 93,
-   "home_team_score": 91
-  },
-  {
-   "datetime": "2026-12-25T19:30:00.000Z",
-   "status": "Final",
-   "status_state": "final",
-   "period": 4,
-   "postseason": false,
-   "visitor_team": {
-    "abbreviation": "MIA",
-    "name": "Heat",
-    "record": "20-11"
-   },
-   "home_team": {
-    "abbreviation": "BOS",
-    "name": "Celtics",
-    "record": "23-8"
-   },
-   "visitor_team_score": 85,
-   "home_team_score": 131
-  },
-  {
-   "datetime": "2026-12-25T22:00:00.000Z",
-   "status": "Final",
-   "status_state": "final",
-   "period": 4,
-   "postseason": false,
-   "visitor_team": {
-    "abbreviation": "PHI",
-    "name": "76ers",
-    "record": "20-11"
-   },
-   "home_team": {
-    "abbreviation": "LAL",
-    "name": "Lakers",
-    "record": "23-8"
-   },
-   "visitor_team_score": 126,
-   "home_team_score": 104
-  },
-  {
-   "datetime": "2026-12-26T01:00:00.000Z",
-   "status": "Final",
-   "status_state": "final",
-   "period": 4,
-   "postseason": false,
-   "visitor_team": {
-    "abbreviation": "OKC",
-    "name": "Thunder",
+    "abbreviation": "POR",
+    "name": "Trail Blazers",
     "record": "17-14"
    },
    "home_team": {
-    "abbreviation": "MIN",
-    "name": "Timberwolves",
-    "record": "21-11"
+    "abbreviation": "WAS",
+    "name": "Wizards",
+    "record": "12-20"
    },
-   "visitor_team_score": 114,
-   "home_team_score": 107
+   "visitor_team_score": 113,
+   "home_team_score": 123
   },
   {
-   "datetime": "2026-12-26T03:30:00.000Z",
+   "datetime": "2026-12-26T20:30:00.000Z",
    "status": "Final",
    "status_state": "final",
    "period": 4,
    "postseason": false,
    "visitor_team": {
-    "abbreviation": "DEN",
-    "name": "Nuggets",
-    "record": "17-12"
+    "abbreviation": "CHA",
+    "name": "Hornets",
+    "record": "12-18"
    },
    "home_team": {
-    "abbreviation": "GSW",
-    "name": "Warriors",
+    "abbreviation": "ATL",
+    "name": "Hawks",
+    "record": "18-12"
+   },
+   "visitor_team_score": 111,
+   "home_team_score": 107
+  },
+  {
+   "datetime": "2026-12-26T22:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "IND",
+    "name": "Pacers",
+    "record": "14-17"
+   },
+   "home_team": {
+    "abbreviation": "UTA",
+    "name": "Jazz",
+    "record": "8-24"
+   },
+   "visitor_team_score": 118,
+   "home_team_score": 114
+  },
+  {
+   "datetime": "2026-12-26T23:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "NOP",
+    "name": "Pelicans",
+    "record": "8-25"
+   },
+   "home_team": {
+    "abbreviation": "BKN",
+    "name": "Nets",
+    "record": "12-19"
+   },
+   "visitor_team_score": 110,
+   "home_team_score": 113
+  },
+  {
+   "datetime": "2026-12-27T00:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "TOR",
+    "name": "Raptors",
+    "record": "12-19"
+   },
+   "home_team": {
+    "abbreviation": "ORL",
+    "name": "Magic",
+    "record": "16-14"
+   },
+   "visitor_team_score": 84,
+   "home_team_score": 94
+  },
+  {
+   "datetime": "2026-12-27T01:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "DET",
+    "name": "Pistons",
+    "record": "18-13"
+   },
+   "home_team": {
+    "abbreviation": "CHI",
+    "name": "Bulls",
+    "record": "13-18"
+   },
+   "visitor_team_score": 115,
+   "home_team_score": 106
+  },
+  {
+   "datetime": "2026-12-27T01:00:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "PHX",
+    "name": "Suns",
     "record": "15-16"
    },
-   "visitor_team_score": 116,
-   "home_team_score": 108
+   "home_team": {
+    "abbreviation": "DAL",
+    "name": "Mavericks",
+    "record": "19-11"
+   },
+   "visitor_team_score": 109,
+   "home_team_score": 117
+  },
+  {
+   "datetime": "2026-12-27T03:30:00.000Z",
+   "status": "Final",
+   "status_state": "final",
+   "period": 4,
+   "postseason": false,
+   "visitor_team": {
+    "abbreviation": "MEM",
+    "name": "Grizzlies",
+    "record": "22-11"
+   },
+   "home_team": {
+    "abbreviation": "LAC",
+    "name": "Clippers",
+    "record": "6-24"
+   },
+   "visitor_team_score": 122,
+   "home_team_score": 100
   }
  ]
 }
